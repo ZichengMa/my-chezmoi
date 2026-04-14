@@ -1,0 +1,11 @@
+alias platformctl="ssh root@platformctl.glm.ai -t -q --"
+
+alias ls='lsd --icon always --long --header --date "+%Y-%m-%d %H:%M" --group-dirs first --blocks name,size,date -A'
+alias ll='lsd --icon always --long --header --date "+%Y-%m-%d %H:%M" --group-dirs first --blocks name,size,date --all'
+alias lt='lsd --icon always --long --header --date "+%Y-%m-%d %H:%M" --group-dirs first --blocks name,size,date --tree --depth 2'
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+eval "$(starship init zsh)"
